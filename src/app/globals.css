@@ -93,3 +93,14 @@
 .hero-background {opacity:0;transition:opacity 1s ease;object-position:50% 42%}
 .hero-background[data-active=true] {opacity:1}
 @media(prefers-reduced-motion:reduce) {.hero-background {transition:none}}
+@media(max-width:680px){
+  .about-image{height:clamp(245px,74vw,380px);margin-right:0}
+  .about-image img{width:calc(50% - 6px)!important}
+  .about-image::after{
+    content:"";
+    position:absolute;
+    inset:0 0 0 calc(50% + 6px);
+    background:url('/images/decor.jpg') center/cover no-repeat;
+  }
+  .about-image .placeholder-note{z-index:1}
+}
